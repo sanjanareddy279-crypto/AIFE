@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>C. Sanjana Reddy | AI & ML Engineer Portfolio</title>
+    <meta name="description" content="Portfolio of C. Sanjana Reddy, B.Tech student in Artificial Intelligence & Machine Learning at REVA University. Discover projects in Computer Vision, ML predictions, and AI productivity.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="bg-grid"></div>
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+
+    <!-- Header / Navbar -->
+    <header class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">Sanjana<span class="accent">.AIML</span></span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <a href="#about" class="nav-link active">About</a>
+                <a href="#skills" class="nav-link">Skills</a>
+                <a href="#projects" class="nav-link">Projects</a>
+                <a href="#timeline" class="nav-link">Timeline</a>
+                <a href="#contact" class="nav-link">Contact</a>
+                <a href="mailto:sanjanareddy279@gmail.com" class="nav-btn">Hire Me</a>
+            </nav>
+
+            <button class="hamburger-menu" id="hamburger-menu" aria-label="Toggle Navigation Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero-section" id="hero">
+            <div class="hero-content">
+                <div class="badge-container fade-in-up">
+                    <span class="hero-badge">
+                        <span class="pulse-dot"></span> Available for Internships & Projects
+                    </span>
+                </div>
+                <h1 class="hero-title fade-in-up delay-1">
+                    Hi, I'm <span class="highlight">C. Sanjana Reddy</span>
+                </h1>
+                <h2 class="hero-subtitle fade-in-up delay-2">
+                    I specialize in <span class="txt-rotate" id="typewriter" data-period="2000" data-rotate='[ "Artificial Intelligence", "Machine Learning", "Computer Vision", "Software Development" ]'></span>
+                </h2>
+                <p class="hero-description fade-in-up delay-3">
+                    A B.Tech student at REVA University passionate about translating complex data into intelligent products, building state-of-the-art computer vision models, and writing clean, scalable software.
+                </p>
+                <div class="hero-ctas fade-in-up delay-4">
+                    <a href="#projects" class="btn btn-primary">
+                        <span>View Projects</span>
+                        <i data-lucide="arrow-right" class="icon-sm"></i>
+                    </a>
+                    <a href="#contact" class="btn btn-secondary">
+                        <span>Get In Touch</span>
+                    </a>
+                </div>
+            </div>
+            
+            <!-- Hero Decorative Canvas/Neural Net -->
+            <div class="hero-visual fade-in delay-3">
+                <div class="network-container">
+                    <svg class="neural-network" viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Connecting lines -->
+                        <line x1="100" y1="100" x2="200" y2="70" class="net-line line-1" />
+                        <line x1="100" y1="100" x2="150" y2="200" class="net-line line-2" />
+                        <line x1="200" y1="70" x2="300" y2="100" class="net-line line-3" />
+                        <line x1="200" y1="70" x2="250" y2="220" class="net-line line-4" />
+                        <line x1="150" y1="200" x2="250" y2="220" class="net-line line-5" />
+                        <line x1="150" y1="200" x2="200" y2="320" class="net-line line-6" />
+                        <line x1="250" y1="220" x2="300" y2="100" class="net-line line-7" />
+                        <line x1="250" y1="220" x2="200" y2="320" class="net-line line-8" />
+                        <line x1="300" y1="100" x2="200" y2="320" class="net-line line-9" />
+                        
+                        <!-- Nodes -->
+                        <circle cx="100" cy="100" r="10" class="net-node node-1" />
+                        <circle cx="200" cy="70" r="12" class="net-node node-2" />
+                        <circle cx="300" cy="100" r="10" class="net-node node-3" />
+                        <circle cx="150" cy="200" r="14" class="net-node node-4" />
+                        <circle cx="250" cy="220" r="15" class="net-node node-5" />
+                        <circle cx="200" cy="320" r="11" class="net-node node-6" />
+                        
+                        <!-- Glow filters -->
+                        <defs>
+                            <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+                                <feGaussianBlur stdDeviation="5" result="blur" />
+                                <feComposite in="SourceGraphic" in2="blur" operator="over" />
+                            </filter>
+                        </defs>
+                    </svg>
+                    <div class="floating-tech-card python-card">
+                        <i data-lucide="code-2" class="tech-icon"></i>
+                        <span>Python</span>
+                    </div>
+                    <div class="floating-tech-card vision-card">
+                        <i data-lucide="eye" class="tech-icon"></i>
+                        <span>OpenCV</span>
+                    </div>
+                    <div class="floating-tech-card ml-card">
+                        <i data-lucide="cpu" class="tech-icon"></i>
+                        <span>ML Models</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section class="about-section scroll-reveal" id="about">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">About Me</span>
+                    <h2 class="section-title">Envisioning the Future of AI</h2>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p class="about-lead">
+                            I am an Artificial Intelligence & Machine Learning student at REVA University with a profound interest in computer vision, deep neural networks, and scalable application development.
+                        </p>
+                        <p class="about-body">
+                            My journey in technology started with a curiosity for how computers perceive and understand our world. This led me to dive deep into Python, OpenCV, and MediaPipe to build interfaces that connect human actions with machine logic. I enjoy the process of dissecting complex problems—whether it is interpreting sign language in real-time or predicting student outcomes—and architecting robust programmatic solutions.
+                        </p>
+                        
+                        <div class="stats-grid">
+                            <div class="stat-card">
+                                <span class="stat-num">4+</span>
+                                <span class="stat-label">Core AI/ML Projects</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-num">2026</span>
+                                <span class="stat-label">Graduation Year</span>
+                            </div>
+                            <div class="stat-card">
+                                <span class="stat-num">100%</span>
+                                <span class="stat-label">Passion & Focus</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-cards">
+                        <div class="info-card">
+                            <i data-lucide="graduation-cap" class="info-card-icon"></i>
+                            <div class="info-card-content">
+                                <h3>Education</h3>
+                                <p>B.Tech in Artificial Intelligence & Machine Learning</p>
+                                <span class="info-meta">REVA University • Expected 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <i data-lucide="terminal" class="info-card-icon"></i>
+                            <div class="info-card-content">
+                                <h3>Career Objective</h3>
+                                <p>To innovate in Artificial Intelligence, Computer Vision, Data Analysis and Software Development by building systems that make a tangible impact.</p>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+                            <i data-lucide="globe-2" class="info-card-icon"></i>
+                            <div class="info-card-content">
+                                <h3>Languages</h3>
+                                <p>English (Fluent), Telugu (Native), Hindi (Conversational)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section class="skills-section scroll-reveal" id="skills">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Expertise</span>
+                    <h2 class="section-title">Technical Skills</h2>
+                </div>
+
+                <div class="skills-filter-container">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="languages">Languages</button>
+                    <button class="filter-btn" data-filter="libraries">Libraries & Frameworks</button>
+                    <button class="filter-btn" data-filter="tools">Tools & Platforms</button>
+                </div>
+
+                <div class="skills-grid" id="skills-grid">
+                    <!-- Languages -->
+                    <div class="skill-card" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lang-python">
+                                <span class="skill-icon-abbr">Py</span>
+                            </div>
+                            <h3 class="skill-name">Python</h3>
+                        </div>
+                        <p class="skill-desc">Primary language for AIML pipelines, model creation, and data processing.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 90%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lang-c">
+                                <span class="skill-icon-abbr">C</span>
+                            </div>
+                            <h3 class="skill-name">C</h3>
+                        </div>
+                        <p class="skill-desc">Solid foundation in memory management, data structures, and algorithms.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 75%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="languages">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lang-sql">
+                                <span class="skill-icon-abbr">SQL</span>
+                            </div>
+                            <h3 class="skill-name">SQL</h3>
+                        </div>
+                        <p class="skill-desc">Data query optimization, database design, and structured data querying.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 80%"></div></div>
+                    </div>
+
+                    <!-- Libraries & Frameworks -->
+                    <div class="skill-card" data-category="libraries">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lib-opencv">
+                                <span class="skill-icon-abbr">CV</span>
+                            </div>
+                            <h3 class="skill-name">OpenCV</h3>
+                        </div>
+                        <p class="skill-desc">Image processing, image manipulation, edge detection, and real-time vision pipelines.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="libraries">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lib-mediapipe">
+                                <span class="skill-icon-abbr">MP</span>
+                            </div>
+                            <h3 class="skill-name">MediaPipe</h3>
+                        </div>
+                        <p class="skill-desc">Google's framework for multi-hand, face, and pose tracking models.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="libraries">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lib-flask">
+                                <span class="skill-icon-abbr">Fl</span>
+                            </div>
+                            <h3 class="skill-name">Flask</h3>
+                        </div>
+                        <p class="skill-desc">Lightweight micro-framework used to construct web app APIs and deploy ML models.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 80%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="libraries">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lib-numpy">
+                                <span class="skill-icon-abbr">Np</span>
+                            </div>
+                            <h3 class="skill-name">NumPy</h3>
+                        </div>
+                        <p class="skill-desc">Multidimensional array manipulations, mathematical models, and vector processing.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 90%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="libraries">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper lib-pandas">
+                                <span class="skill-icon-abbr">Pd</span>
+                            </div>
+                            <h3 class="skill-name">Pandas</h3>
+                        </div>
+                        <p class="skill-desc">Structured data analysis, data manipulation, cleaning, and CSV parsing.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-card" data-category="tools">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper tool-git">
+                                <span class="skill-icon-abbr">Gt</span>
+                            </div>
+                            <h3 class="skill-name">Git</h3>
+                        </div>
+                        <p class="skill-desc">Version control system for tracking changes and branching code repositories.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 85%"></div></div>
+                    </div>
+
+                    <div class="skill-card" data-category="tools">
+                        <div class="skill-header">
+                            <div class="skill-icon-wrapper tool-github">
+                                <span class="skill-icon-abbr">Gh</span>
+                            </div>
+                            <h3 class="skill-name">GitHub</h3>
+                        </div>
+                        <p class="skill-desc">Code hosting platform, collaborative workflows, and portfolio publication.</p>
+                        <div class="skill-progress-bar"><div class="progress" style="width: 88%"></div></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section class="projects-section scroll-reveal" id="projects">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">My Work</span>
+                    <h2 class="section-title">Featured Projects</h2>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card">
+                        <div class="project-visual signbridge-visual">
+                            <!-- Premium Custom CSS graphic for SignBridge (Hand gesture & wave representation) -->
+                            <div class="visual-overlay"></div>
+                            <svg class="proj-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M40 70 Q 60 40, 80 70 T 120 70" fill="none" stroke="url(#gradient-1)" stroke-width="4" stroke-linecap="round" />
+                                <circle cx="80" cy="70" r="6" fill="#00f2fe" />
+                                <circle cx="100" cy="60" r="4" fill="#4facfe" />
+                                <circle cx="120" cy="70" r="5" fill="#00f2fe" />
+                                <line x1="80" y1="70" x2="100" y2="60" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="3 3" />
+                                <line x1="100" y1="60" x2="120" y2="70" stroke="#00f2fe" stroke-width="1.5" stroke-dasharray="3 3" />
+                                <text x="100" y="105" fill="#a0aec0" font-family="'Outfit', sans-serif" font-size="10" text-anchor="middle">GESTURE MAPPING</text>
+                                <defs>
+                                    <linearGradient id="gradient-1" x1="0%" y1="0%" x2="100%" y2="0%">
+                                        <stop offset="0%" stop-color="#4facfe" />
+                                        <stop offset="100%" stop-color="#00f2fe" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Computer Vision & Deep Learning</span>
+                            <h3 class="project-title">SignBridge AI</h3>
+                            <p class="project-description">
+                                A real-time sign language translation system that deciphers hand gestures from camera inputs and outputs text/speech translations instantly.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">MediaPipe</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanjanareddy279" target="_blank" class="project-link">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github" class="icon-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card">
+                        <div class="project-visual prediction-visual">
+                            <!-- Premium Custom CSS graphic for Performance Prediction (Analytics & charts) -->
+                            <div class="visual-overlay"></div>
+                            <svg class="proj-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="30" y="80" width="20" height="20" fill="url(#gradient-2)" rx="3" />
+                                <rect x="65" y="50" width="20" height="50" fill="url(#gradient-2)" rx="3" />
+                                <rect x="100" y="30" width="20" height="70" fill="url(#gradient-2)" rx="3" />
+                                <circle cx="135" cy="20" r="6" fill="#f093fb" />
+                                <path d="M40 80 L75 50 L110 30 L135 20" fill="none" stroke="#f093fb" stroke-width="2.5" stroke-linecap="round" />
+                                <text x="100" y="112" fill="#a0aec0" font-family="'Outfit', sans-serif" font-size="10" text-anchor="middle">PREDICTION FORECAST</text>
+                                <defs>
+                                    <linearGradient id="gradient-2" x1="0%" y1="0%" x2="0%" y2="100%">
+                                        <stop offset="0%" stop-color="#f5576c" />
+                                        <stop offset="100%" stop-color="#f093fb" />
+                                    </linearGradient>
+                                </defs>
+                            </svg>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Supervised Machine Learning</span>
+                            <h3 class="project-title">Student Performance Prediction</h3>
+                            <p class="project-description">
+                                An ML system built to predict students' academic outcomes by processing metrics like past scores, attendance records, and study durations.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">NumPy</span>
+                                <span class="tag">Pandas</span>
+                                <span class="tag">Flask</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanjanareddy279" target="_blank" class="project-link">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github" class="icon-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card">
+                        <div class="project-visual parking-visual">
+                            <!-- Premium Custom CSS graphic for Smart Parking (Spaces & tracking) -->
+                            <div class="visual-overlay"></div>
+                            <svg class="proj-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <rect x="30" y="30" width="40" height="60" fill="none" stroke="#00cdac" stroke-width="2" rx="4" />
+                                <text x="50" y="65" fill="#00cdac" font-family="'Outfit', sans-serif" font-size="16" font-weight="bold" text-anchor="middle">P</text>
+                                <circle cx="50" cy="42" r="4" fill="#00cdac" />
+                                
+                                <rect x="130" y="30" width="40" height="60" fill="none" stroke="#e1306c" stroke-width="2" rx="4" />
+                                <text x="150" y="65" fill="#e1306c" font-family="'Outfit', sans-serif" font-size="16" font-weight="bold" text-anchor="middle">P</text>
+                                <circle cx="150" cy="42" r="4" fill="#e1306c" />
+                                
+                                <text x="50" y="105" fill="#00cdac" font-family="'Outfit', sans-serif" font-size="9" text-anchor="middle">VACANT</text>
+                                <text x="150" y="105" fill="#e1306c" font-family="'Outfit', sans-serif" font-size="9" text-anchor="middle">OCCUPIED</text>
+                            </svg>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">Computer Vision & Automation</span>
+                            <h3 class="project-title">Smart Parking System</h3>
+                            <p class="project-description">
+                                An automated vision system detecting empty parking slots from surveillance camera feeds, assisting in active traffic and parking slot regulation.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">OpenCV</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanjanareddy279" target="_blank" class="project-link">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github" class="icon-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Project 4 -->
+                    <div class="project-card">
+                        <div class="project-visual focusflow-visual">
+                            <!-- Premium Custom CSS graphic for FocusFlow (Timer & flow circles) -->
+                            <div class="visual-overlay"></div>
+                            <svg class="proj-svg" viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">
+                                <circle cx="100" cy="55" r="30" fill="none" stroke="#2575fc" stroke-width="3" stroke-dasharray="188" stroke-dashoffset="50" />
+                                <circle cx="100" cy="55" r="22" fill="none" stroke="#6a11cb" stroke-width="1.5" stroke-dasharray="138" stroke-dashoffset="20" />
+                                <path d="M100 35 L100 55 L115 55" fill="none" stroke="#2575fc" stroke-width="3" stroke-linecap="round" />
+                                <text x="100" y="105" fill="#a0aec0" font-family="'Outfit', sans-serif" font-size="10" text-anchor="middle">PRODUCTIVITY RADAR</text>
+                            </svg>
+                        </div>
+                        <div class="project-info">
+                            <span class="project-meta">AI Productivity Application</span>
+                            <h3 class="project-title">FocusFlow</h3>
+                            <p class="project-description">
+                                An intelligent web platform designed to analyze work patterns, predict fatigue points, and trigger customizable break timelines to keep users focused.
+                            </p>
+                            <div class="project-tags">
+                                <span class="tag">Flask</span>
+                                <span class="tag">AI Engine</span>
+                                <span class="tag">Python</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/sanjanareddy279" target="_blank" class="project-link">
+                                    <span>Code Repository</span>
+                                    <i data-lucide="github" class="icon-xs"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Timeline / Experience Section -->
+        <section class="timeline-section scroll-reveal" id="timeline">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">My Journey</span>
+                    <h2 class="section-title">Education & Milestones</h2>
+                </div>
+
+                <div class="timeline">
+                    <!-- Timeline Line -->
+                    <div class="timeline-bar"></div>
+
+                    <!-- Item 1 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">2022 - 2026</div>
+                        <div class="timeline-card">
+                            <span class="timeline-category">Academic Journey</span>
+                            <h3 class="timeline-title">B.Tech in Artificial Intelligence & Machine Learning</h3>
+                            <p class="timeline-location">REVA University</p>
+                            <p class="timeline-text">
+                                Currently pursuing specializations in AI fundamentals, machine learning models, database architecture, neural networks, and computer vision systems. Engaging in academic research and hands-on laboratory software projects.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Ongoing</div>
+                        <div class="timeline-card">
+                            <span class="timeline-category">Hackathons & Events</span>
+                            <h3 class="timeline-title">Inter-College Hackathon Competitions</h3>
+                            <p class="timeline-location">Various Host Universities</p>
+                            <p class="timeline-text">
+                                Actively participating in college hackathons, resolving real-world engineering issues, drafting prototypes in short spans, and brainstorming designs with other student developers.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-date">Future Horizon</div>
+                        <div class="timeline-card">
+                            <span class="timeline-category">Career Targets</span>
+                            <h3 class="timeline-title">AI Research & Software Engineering</h3>
+                            <p class="timeline-location">Corporate R&D</p>
+                            <p class="timeline-text">
+                                Aspiring to secure internships and full-time positions where I can write algorithms to solve computer vision, automation, or analytics challenges.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="contact-section scroll-reveal" id="contact">
+            <div class="section-container">
+                <div class="section-header">
+                    <span class="section-tag">Let's Connect</span>
+                    <h2 class="section-title">Get In Touch</h2>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h3 class="contact-info-title">Let's build something intelligent.</h3>
+                        <p class="contact-info-desc">
+                            Have an interesting project, internship opportunity, or just want to chat about AI & Computer Vision? Feel free to drop a message!
+                        </p>
+                        
+                        <div class="contact-details">
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="mail"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="label">Email Me</span>
+                                    <a href="mailto:sanjanareddy279@gmail.com" class="value">sanjanareddy279@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-icon-wrapper">
+                                    <i data-lucide="map-pin"></i>
+                                </div>
+                                <div class="contact-text">
+                                    <span class="label">Location</span>
+                                    <span class="value">Bengaluru, Karnataka, India</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="social-links">
+                            <a href="https://github.com/sanjanareddy279" target="_blank" class="social-btn" aria-label="GitHub">
+                                <i data-lucide="github"></i>
+                            </a>
+                            <a href="https://linkedin.com" target="_blank" class="social-btn" aria-label="LinkedIn">
+                                <i data-lucide="linkedin"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" class="form-input" placeholder=" " required>
+                                <label for="name" class="form-label">Your Name</label>
+                            </div>
+                            
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" class="form-input" placeholder=" " required>
+                                <label for="email" class="form-label">Email Address</label>
+                            </div>
+
+                            <div class="form-group">
+                                <input type="text" id="subject" name="subject" class="form-input" placeholder=" ">
+                                <label for="subject" class="form-label">Subject</label>
+                            </div>
+
+                            <div class="form-group">
+                                <textarea id="message" name="message" class="form-input textarea-input" placeholder=" " rows="5" required></textarea>
+                                <label for="message" class="form-label">Message</label>
+                            </div>
+
+                            <button type="submit" class="btn btn-primary submit-btn">
+                                <span>Send Message</span>
+                                <i data-lucide="send" class="icon-sm"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-left">
+                <a href="#" class="logo">
+                    <span class="logo-text">Sanjana<span class="accent">.AIML</span></span>
+                </a>
+                <p class="footer-tagline">Innovating at the intersection of sight and logic.</p>
+            </div>
+            
+            <div class="footer-right">
+                <p class="copyright">&copy; 2026 C. Sanjana Reddy. All Rights Reserved.</p>
+                <p class="designed-by">Designed & Built with <i data-lucide="heart" class="heart-icon"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification (Popup for form submissions) -->
+    <div id="toast" class="toast">
+        <div class="toast-content">
+            <i data-lucide="check-circle" class="toast-icon"></i>
+            <div class="toast-message">
+                <span class="toast-title">Message Sent!</span>
+                <span class="toast-desc">Thank you. I'll get back to you shortly.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
